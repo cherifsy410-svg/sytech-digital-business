@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-label="Illustration À propos de SYTECH Digital Business">
+  <defs>
+    <linearGradient id="bgAbout" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#001a4d" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+    <radialGradient id="spot" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FFD400" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#FFD400" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="900" height="600" fill="url(#bgAbout)" />
+  <rect width="900" height="600" fill="url(#spot)" />
+
+  <!-- Fenêtre collaborative -->
+  <rect x="90" y="80" width="720" height="400" rx="24" fill="#0f172a" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2" />
+  <rect x="90" y="80" width="720" height="52" rx="24" fill="#1e293b" />
+  <rect x="90" y="108" width="720" height="24" fill="#1e293b" />
+  <circle cx="128" cy="106" r="7" fill="#ef4444" />
+  <circle cx="152" cy="106" r="7" fill="#FFD400" />
+  <circle cx="176" cy="106" r="7" fill="#22c55e" />
+
+  <!-- Cartes compétences -->
+  <rect x="130" y="168" width="300" height="120" rx="16" fill="#020617" stroke="#FFD400" stroke-opacity="0.4" />
+  <text x="158" y="208" font-family="Arial, sans-serif" font-size="18" font-weight="900" fill="#FFD400">FORMATIONS PRATIQUES</text>
+  <rect x="158" y="226" width="210" height="10" rx="5" fill="#94a3b8" opacity="0.6" />
+  <rect x="158" y="248" width="160" height="10" rx="5" fill="#60a5fa" opacity="0.7" />
+
+  <rect x="470" y="168" width="300" height="120" rx="16" fill="#020617" stroke="#3b82f6" stroke-opacity="0.45" />
+  <text x="498" y="208" font-family="Arial, sans-serif" font-size="18" font-weight="900" fill="#ffffff">EBOOKS &amp; RESSOURCES</text>
+  <rect x="498" y="226" width="220" height="10" rx="5" fill="#94a3b8" opacity="0.6" />
+  <rect x="498" y="248" width="175" height="10" rx="5" fill="#FFD400" opacity="0.7" />
+
+  <!-- Bloc bas -->
+  <rect x="130" y="316" width="640" height="124" rx="16" fill="#001a4d" fill-opacity="0.65" stroke="#ffffff" stroke-opacity="0.12" />
+  <circle cx="195" cy="378" r="34" fill="#FFD400" />
+  <text x="195" y="391" font-family="Arial, sans-serif" font-size="34" font-weight="900" text-anchor="middle" fill="#020617">S</text>
+  <text x="255" y="368" font-family="Arial, sans-serif" font-size="22" font-weight="900" fill="#ffffff">SYTECH Digital Business</text>
+  <text x="255" y="398" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#FFD400">Rendre le savoir numérique accessible à tous</text>
+
+  <text x="450" y="542" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#94a3b8">Visuel temporaire — Remplacez par votre photo d'équipe</text>
+</svg>

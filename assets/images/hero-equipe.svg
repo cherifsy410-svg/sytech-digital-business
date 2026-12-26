@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="Illustration de l'équipe SYTECH Digital Business">
+  <defs>
+    <linearGradient id="bgHero" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020617" />
+      <stop offset="50%" stop-color="#001a4d" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+    <radialGradient id="glowGold" cx="75%" cy="25%" r="45%">
+      <stop offset="0%" stop-color="#FFD400" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#FFD400" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="20%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#0057ff" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#0057ff" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="520" fill="url(#bgHero)" />
+  <rect width="1200" height="520" fill="url(#grid)" />
+  <rect width="1200" height="520" fill="url(#glowGold)" />
+  <rect width="1200" height="520" fill="url(#glowBlue)" />
+
+  <!-- Écran gauche : Code -->
+  <rect x="70" y="90" width="330" height="230" rx="16" fill="#0b132b" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2" />
+  <circle cx="96" cy="114" r="6" fill="#ef4444" />
+  <circle cx="116" cy="114" r="6" fill="#FFD400" />
+  <circle cx="136" cy="114" r="6" fill="#22c55e" />
+  <rect x="96" y="142" width="140" height="10" rx="5" fill="#FFD400" opacity="0.9" />
+  <rect x="96" y="166" width="240" height="8" rx="4" fill="#60a5fa" opacity="0.7" />
+  <rect x="116" y="188" width="190" height="8" rx="4" fill="#94a3b8" opacity="0.6" />
+  <rect x="116" y="210" width="220" height="8" rx="4" fill="#34d399" opacity="0.7" />
+  <rect x="96" y="232" width="160" height="8" rx="4" fill="#94a3b8" opacity="0.5" />
+  <rect x="96" y="254" width="250" height="8" rx="4" fill="#FFD400" opacity="0.5" />
+  <rect x="96" y="276" width="120" height="8" rx="4" fill="#60a5fa" opacity="0.6" />
+
+  <!-- Écran central principal -->
+  <rect x="370" y="55" width="460" height="310" rx="20" fill="#0f172a" stroke="#FFD400" stroke-opacity="0.45" stroke-width="2.5" />
+  <rect x="370" y="55" width="460" height="42" rx="20" fill="#1e293b" />
+  <rect x="370" y="77" width="460" height="20" fill="#1e293b" />
+  <circle cx="400" cy="76" r="6" fill="#ef4444" />
+  <circle cx="420" cy="76" r="6" fill="#FFD400" />
+  <circle cx="440" cy="76" r="6" fill="#22c55e" />
+  <text x="600" y="81" font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#cbd5e1">SYTECH STUDIO — FORMATION &amp; INNOVATION</text>
+
+  <!-- Badge central SYTECH -->
+  <rect x="556" y="128" width="88" height="88" rx="20" fill="#FFD400" />
+  <text x="600" y="191" font-family="Arial, sans-serif" font-size="54" font-weight="900" text-anchor="middle" fill="#020617">S</text>
+  <text x="600" y="254" font-family="Arial, sans-serif" font-size="24" font-weight="900" text-anchor="middle" fill="#ffffff" letter-spacing="2">SYTECH DIGITAL BUSINESS</text>
+  <text x="600" y="284" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#FFD400" letter-spacing="3">APPRENDS • ENTREPRENDS • ÉVOLUE</text>
+
+  <!-- Éléments UI en bas de l'écran -->
+  <rect x="420" y="310" width="108" height="32" rx="16" fill="#FFD400" />
+  <text x="474" y="330" font-family="Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle" fill="#020617">WEB &amp; IA</text>
+  <rect x="544" y="310" width="112" height="32" rx="16" fill="#1e293b" stroke="#ffffff" stroke-opacity="0.2" />
+  <text x="600" y="330" font-family="Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#e2e8f0">WINDOWS 11</text>
+  <rect x="672" y="310" width="108" height="32" rx="16" fill="#1e293b" stroke="#ffffff" stroke-opacity="0.2" />
+  <text x="726" y="330" font-family="Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#e2e8f0">SÉCURITÉ</text>
+
+  <!-- Écran droit : Analytics / Business -->
+  <rect x="800" y="100" width="330" height="220" rx="16" fill="#0b132b" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2" />
+  <rect x="830" y="136" width="110" height="12" rx="6" fill="#FFD400" />
+  <rect x="830" y="255" width="32" height="35" rx="6" fill="#3b82f6" />
+  <rect x="876" y="230" width="32" height="60" rx="6" fill="#60a5fa" />
+  <rect x="922" y="205" width="32" height="85" rx="6" fill="#FFD400" />
+  <rect x="968" y="185" width="32" height="105" rx="6" fill="#22c55e" />
+  <rect x="1014" y="160" width="32" height="130" rx="6" fill="#FFD400" />
+  <path d="M846 240 L892 215 L938 190 L984 170 L1030 142" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Bandeau bas -->
+  <rect x="330" y="425" width="540" height="46" rx="23" fill="#020617" fill-opacity="0.85" stroke="#FFD400" stroke-opacity="0.35" />
+  <text x="600" y="453" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#cbd5e1">Visuel temporaire — Remplacez par assets/images/developpeurs-sytech.jpg</text>
+</svg>

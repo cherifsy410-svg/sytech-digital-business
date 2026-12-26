@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Couverture temporaire : Protection de la vie privée dans le monde numérique">
+  <defs>
+    <linearGradient id="bgCyber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020617" />
+      <stop offset="55%" stop-color="#042f2e" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgCyber)" />
+  <circle cx="400" cy="210" r="150" fill="#10b981" fill-opacity="0.12" />
+  <path d="M400 86 L500 128 V220 C500 292 456 346 400 374 C344 346 300 292 300 220 V128 Z" fill="#064e3b" stroke="#34d399" stroke-width="5" />
+  <rect x="368" y="205" width="64" height="54" rx="10" fill="#FFD400" />
+  <path d="M380 205 V184 C380 170 420 170 420 184 V205" fill="none" stroke="#FFD400" stroke-width="8" stroke-linecap="round" />
+  <circle cx="400" cy="232" r="7" fill="#020617" />
+  <text x="400" y="425" font-family="Arial, sans-serif" font-size="24" font-weight="900" text-anchor="middle" fill="#ffffff">PROTECTION DE LA VIE PRIVÉE</text>
+  <text x="400" y="456" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#FFD400" letter-spacing="2">CYBERSÉCURITÉ • 9 MODULES • SYTECH</text>
+</svg>

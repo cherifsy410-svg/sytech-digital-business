@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Couverture temporaire : Débuter dans le business digital">
+  <defs>
+    <linearGradient id="bgBiz" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020617" />
+      <stop offset="55%" stop-color="#2e1065" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgBiz)" />
+  <circle cx="400" cy="210" r="150" fill="#FFD400" fill-opacity="0.14" />
+  <!-- Graphique croissance -->
+  <rect x="290" y="250" width="38" height="70" rx="8" fill="#6366f1" />
+  <rect x="348" y="215" width="38" height="105" rx="8" fill="#818cf8" />
+  <rect x="406" y="180" width="38" height="140" rx="8" fill="#FFD400" />
+  <rect x="464" y="135" width="38" height="185" rx="8" fill="#FFD400" />
+  <path d="M295 230 L367 195 L425 162 L495 112" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" />
+  <polygon points="498,96 510,126 480,118" fill="#ffffff" />
+  <text x="400" y="392" font-family="Arial, sans-serif" font-size="25" font-weight="900" text-anchor="middle" fill="#ffffff">DÉBUTER DANS LE BUSINESS DIGITAL</text>
+  <text x="400" y="428" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#FFD400" letter-spacing="2">MARKETING DIGITAL • VENTE EN LIGNE • SYTECH</text>
+</svg>
